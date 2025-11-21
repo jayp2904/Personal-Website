@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Persaud - Personal Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #001f3f;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            margin: -20px -20px 40px -20px;
+        }
+        
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+        
+        section {
+            margin-bottom: 50px;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+        
+        .education-header h3 {
+            color: #764ba2;
+            font-size: 1.5em;
+        }
+        
+        .education-header .location {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .degree {
+            font-size: 1.2em;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            border-radius: 5px;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+        
+        .experience-header h3 {
+            color: #764ba2;
+            font-size: 1.4em;
+        }
+        
+        .experience-header .date {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .experience-header .location {
+            color: #666;
+            font-size: 0.9em;
+            width: 100%;
+            margin-top: 5px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-top: 15px;
+        }
+        
+        ul li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        .highlights {
+            background: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        
+        .highlights ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .highlights li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .highlights li:last-child {
+            border-bottom: none;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .skill-category {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .interest-tag {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .experience-header, .education-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JAY PERSAUD</h1>
+            <div class="contact-info">
+                <a href="mailto:jay.persaud@queensu.ca">jay.persaud@queensu.ca</a>
+                <span>647-241-0990</span>
+                <a href="https://www.linkedin.com/in/jay-persaud" target="_blank">LinkedIn</a>
+            </div>
+        </header>
+
+        <section id="education">
+            <h2>EDUCATION</h2>
+            <div class="education-item">
+                <div class="education-header">
+                    <h3>Smith School of Business, Queen's University</h3>
+                    <span class="location">Kingston, Ontario</span>
+                </div>
+                <div class="degree">Bachelor of Commerce (Honours) - Class of 2026</div>
+                <div class="highlights">
+                    <ul>
+                        <li><strong>Academics:</strong> 3.87/4.30 Cumulative GPA; A+ in Business Decision Models, Economics, and Financial Accounting</li>
+                        <li><strong>Financial Modelling Preparatory Program:</strong> Completed an 8-month voluntary program, with topics including Public Market Comparables, Precedent Transactions, Discounted Cash Flow, and M&A Analysis; presented to a panel of finance professionals</li>
+                        <li><strong>Awards & Scholarships:</strong> D.I McLeod Dean's List, Peter R.B Armstrong Entrepreneur Scholarship ($14,000), General Electric STAR Award Recipient ($5,000), Principal's Entrance Scholarship ($4,000)</li>
+                        <li><strong>Teaching Assistant:</strong> Completed two semesters as a Teaching Assistant for Financial Accounting (Fall 2023 & Fall 2024)</li>
+                        <li><strong>International Exchange:</strong> Completed a 4-month exchange at NEOMA Business School in Rouen, France (Winter 2025)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>PROFESSIONAL EXPERIENCE</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Real Estate Investments and Valuations Intern</h3>
+                    <span class="date">May 2025 – Aug 2025</span>
+                </div>
+                <div class="experience-header">
+                    <span class="location">Choice Properties REIT - Toronto, Ontario</span>
+                </div>
+                <ul>
+                    <li>Assisted in active transactions by analyzing financial statements, reviewing due diligence materials, and identifying market comps</li>
+                    <li>Built financial models for acquisition opportunities using Excel, incorporating lease and debt assumptions</li>
+                    <li>Led monthly market recap PowerPoints synthesizing industry news and key economic indicators for distribution to senior leadership</li>
+                    <li>Analyzed press releases and earnings reports of major Canadian REITs to create comprehensive peer performance summaries</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Project Consultant</h3>
+                    <span class="date">Sep 2024 – Dec 2024</span>
+                </div>
+                <div class="experience-header">
+                    <span class="location">Smith Business Consulting - Kingston, Ontario</span>
+                </div>
+                <ul>
+                    <li>Completed a semester-long management consulting project for a multi-national, industry-leading chemistry firm within a small team</li>
+                    <li>Conducted market analysis, stakeholder consultations, and regulatory reviews to advise the development of an EV manufacturing plant</li>
+                    <li>Developed financial models in Excel to forecast plant profitability and alternative tests to showcase variations in input assumptions</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Corporate Accounting Intern</h3>
+                    <span class="date">May 2024 – Aug 2024</span>
+                </div>
+                <div class="experience-header">
+                    <span class="location">Choice Properties REIT - Toronto, Ontario</span>
+                </div>
+                <ul>
+                    <li>Led the preparation of ten month-end journal entries and six validation checks regarding different accounts and investment properties</li>
+                    <li>Supported quarterly financial reporting by updating consolidated statements and proofreading drafted reports</li>
+                    <li>Tracked and reported updates on recent company acquisitions and dispositions to assist with ongoing account reconciliations</li>
+                    <li>Developed a comprehensive testing process to ensure data accuracy across ledgers for the implementation of a new consolidation tool</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Corporate Development Intern</h3>
+                    <span class="date">Jun 2022 – Aug 2022</span>
+                </div>
+                <div class="experience-header">
+                    <span class="location">AutoCanada - Toronto, Ontario</span>
+                </div>
+                <ul>
+                    <li>Analyzed financial statements for potential acquisition candidates and updated DCF models in Excel to forecast IRR and profitability</li>
+                    <li>Conducted market research on suitable markets and growth opportunities in Canada for future expansion</li>
+                    <li>Assisted in building slide decks in PowerPoint on serious investment targets for review by board of directors</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="extracurricular">
+            <h2>EXTRACURRICULAR EXPERIENCE</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Queen's Sports Industry Committee (QSIC)</h3>
+                    <span class="date">Mar 2023 - Present</span>
+                </div>
+                <div class="experience-header">
+                    <span class="location">Co-Chair (2025-26), Sponsorship Director (2024-25), Case and Simulation Coordinator (2023-24) - Kingston, Ontario</span>
+                </div>
+                <ul>
+                    <li>Leading a 30-student executive team to organize 5 corporate events in Toronto and Kingston throughout the year, including a flagship 3-day conference that is the highest attended student-led conference at Queen's University with ~150 attendees per year</li>
+                    <li>Overseeing all 12 club portfolios, providing comprehensive guidance and feedback on initiatives, progress, and challenges</li>
+                    <li>Spearheading sponsorship initiatives to secure $40,000 in funding and maintaining long-term relationships with corporate partners</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Strive Marketing Consulting (SMC)</h3>
+                    <span class="date">Mar 2024 - Present</span>
+                </div>
+                <div class="experience-header">
+                    <span class="location">Finance Director (2025-26), Business Development Coordinator (2024-25) - Kingston, Ontario</span>
+                </div>
+                <ul>
+                    <li>Driving annual client acquisition initiatives to obtain five corporate clients and $13,000 in revenue for a non-profit consultancy</li>
+                    <li>Led financial reconciliation and budgeting processes that resulted in 42% of gross revenue being donated to charity</li>
+                    <li>Co-developed and presented nine pitches in PowerPoint that were presented to clients' senior leadership and board members</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="additional">
+            <h2>ADDITIONAL INFORMATION</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Certifications</h4>
+                    <ul>
+                        <li>Currently Pursuing CFA Level I</li>
+                        <li>Bloomberg Market Concepts Certificate</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Skills and Languages</h4>
+                    <ul>
+                        <li>Advanced Proficiency with Microsoft Excel, PowerPoint, and Word</li>
+                        <li>Working Proficiency in French</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Interests</h4>
+                    <div class="interests">
+                        <span class="interest-tag">Toronto Sports Teams</span>
+                        <span class="interest-tag">Short Video Production</span>
+                        <span class="interest-tag">Economics Podcasts</span>
+                        <span class="interest-tag">U.S Geography</span>
+                        <span class="interest-tag">Recreational Hockey</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
